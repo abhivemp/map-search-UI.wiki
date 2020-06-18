@@ -5,4 +5,5 @@ There, run the `app.py` file:
 ```
 python app.py
 ```
-Access the flask link. 
+Open the link provided by the terminal.
+Voila! 
